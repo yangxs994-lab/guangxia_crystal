@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>光匣 · 水晶测试</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="font-['Noto_Sans_SC'] bg-gradient-to-br from-[#f6f7fb] to-[#eef3ff] text-gray-800">
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-gray-200">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center gap-3">
+      <span class="material-symbols-outlined text-[#5a6cff]">diamond</span>
+      <div>
+        <h1 class="text-lg font-semibold">光匣 · 水晶测试</h1>
+        <p class="text-sm text-gray-500">为你推荐 · 光匣水晶组合</p>
+      </div>
+      <div class="ml-auto text-xs text-gray-500">移动端优先</div>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-6">
+    <section class="mb-6 p-4 rounded-xl bg-white shadow-soft">
+      <h2 class="text-xl font-semibold mb-2">流程概览</h2>
+      <p class="text-sm text-gray-600 leading-relaxed">依次完成三个部分：Part 1 维度量表（50 题）、Part 2 能量风格（9 题）、使用偏好（P1 场景单选 + P2 形式多选），系统会在浏览器内计算并推荐「核心主石 + 1–2 辅助石 + 可选通用放大器」。</p>
+    </section>
+
+    <section id="part1-section" class="mb-6 p-4 rounded-xl bg-white shadow-soft">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="material-symbols-outlined text-[#5a6cff]">checklist</span>
+        <h2 class="text-xl font-semibold">Part 1：10 大心理-能量维度量表</h2>
+      </div>
+      <div id="part1-form" class="space-y-6"></div>
+      <div class="mt-4 flex justify-end">
+        <button id="to-part2" class="btn-primary">完成 Part 1，继续</button>
+      </div>
+    </section>
+
+    <section id="part2-section" class="mb-6 p-4 rounded-xl bg-white shadow-soft hidden">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="material-symbols-outlined text-[#5a6cff]">sprint</span>
+        <h2 class="text-xl font-semibold">Part 2：能量风格</h2>
+      </div>
+      <div id="part2-form" class="space-y-6"></div>
+      <div class="mt-4 flex justify-end">
+        <button id="to-preferences" class="btn-primary">完成 Part 2，继续</button>
+      </div>
+    </section>
+
+    <section id="preferences-section" class="mb-6 p-4 rounded-xl bg-white shadow-soft hidden">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="material-symbols-outlined text-[#5a6cff]">thumb_up</span>
+        <h2 class="text-xl font-semibold">使用偏好</h2>
+      </div>
+      <div id="preferences-form" class="space-y-6"></div>
+      <div class="mt-4 flex justify-end gap-3">
+        <button id="compute-result" class="btn-primary">查看结果</button>
+      </div>
+    </section>
+
+    <section id="result-section" class="mb-6 p-4 rounded-xl bg-white shadow-soft hidden"></section>
+
+    <footer class="mt-10 text-center text-xs text-gray-500">
+      <p>非医疗建议。请以你的感受为准，天然晶石的体验因人而异。</p>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
